@@ -2,7 +2,7 @@ const express = require('express')
 const app = express()
 
 app.get('/',(req,res)=>{
-res.send("Hello  and welcome from Express frontend")
+res.send("Hello  and Welcome from Express frontend")
 })
 
 app.listen(3000,'0.0.0.0')
